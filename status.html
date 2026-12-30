@@ -15,4 +15,28 @@ th { background: #2f382f; color: #c5d6b2; text-transform: uppercase; font-size: 
 tr:hover { background: #2a312a; }
 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
 @media (max-width: 820px) { .grid { grid-template-columns: 1fr; } }
- body { padding: 10px; }</style></head><body><div id="live-status-box" class="meta" style="border-left-color: #d9534f;">🔴 <b>OFFLINE</b> &nbsp;|&nbsp; Der Gameserver ist aktuell gestoppt.</div></body></html>
+ body { padding: 10px; }</style></head><body>
+    <div id="live-status-box" class="meta" style="border-left-color: #5cb85c;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+            <div>🟢 <b>ONLINE</b> &nbsp;|&nbsp; Server: <b>..::$M WAR JET DOGSs::.. [OpenMoHAA]</b></div>
+            <div>Map: <b>renan</b> &nbsp;|&nbsp; Spieler: <b>0 / 22</b></div>
+        </div>
+        <p style='margin: 8px 0 0 0; color: #9aa396; font-size: 0.9em;'>Aktuell sind keine Spieler auf dem Server.</p>
+    </div>
+    
+    <script>
+    (function() {
+        const generatedAt = 1798640702;
+        const maxAgeSeconds = 360; 
+        const now = Math.floor(Date.now() / 1000);
+        if ((now - generatedAt) > maxAgeSeconds) {
+            const box = document.getElementById("live-status-box");
+            if (box) {
+                box.style.borderLeftColor = "#d9534f";
+                box.innerHTML = '🔴 <b>OFFLINE</b> &nbsp;|&nbsp; Server ist derzeit nicht erreichbar (Letztes Signal: 30.12.2026 15:25 Uhr)';
+            }
+        }
+    })();
+    </script>
+    
+    </body></html>
