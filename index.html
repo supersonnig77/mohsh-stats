@@ -22,35 +22,31 @@ tr:hover { background: #2a312a; }
     <div id="live-status-box" class="meta" style="border-left-color: #5cb85c;">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
             <div>🟢 <b>ONLINE</b> &nbsp;|&nbsp; Server: <b>..::$M WAR JET DOGSs::.. [OpenMoHAA]</b></div>
-            <div>Map: <b>renan</b> &nbsp;|&nbsp; Spieler: <b>1 / 22</b></div>
+            <div>Map: <b>renan</b> &nbsp;|&nbsp; Spieler: <b>0 / 22</b></div>
         </div>
-        
-        <table style="margin-top: 12px;">
-            <tr><th>Spieler aktuell online</th><th>Score</th><th>Ping</th></tr>
-            <tr><td><b>[WJD]Supersonnig</b></td><td>0</td><td>80 ms</td></tr>
-        </table>
+        <p style='margin: 8px 0 0 0; color: #9aa396; font-size: 0.9em;'>Aktuell sind keine Spieler auf dem Server.</p>
     </div>
     
     <script>
     (function() {
-        const generatedAt = 1798662601;
+        const generatedAt = 1798662901;
         const maxAgeSeconds = 420; 
         const now = Math.floor(Date.now() / 1000);
         if ((now - generatedAt) > maxAgeSeconds) {
             const box = document.getElementById("live-status-box");
             if (box) {
                 box.style.borderLeftColor = "#d9534f";
-                box.innerHTML = '🔴 <b>OFFLINE</b> &nbsp;|&nbsp; Server ist derzeit nicht erreichbar (Letztes Signal: 30.12.2026 21:30 Uhr)';
+                box.innerHTML = '🔴 <b>OFFLINE</b> &nbsp;|&nbsp; Server ist derzeit nicht erreichbar (Letztes Signal: 30.12.2026 21:35 Uhr)';
             }
         }
     })();
     </script>
     
     
-<div class="meta">Aktuelle/Letzte Map: <b>obj/renan</b> &nbsp;|&nbsp; Ausgewertete Logs: <b>1 Datei(en)</b> &nbsp;|&nbsp; Letztes Update: <b>30.12.2026 21:30:01</b></div>
+<div class="meta">Aktuelle/Letzte Map: <b>obj/renan</b> &nbsp;|&nbsp; Ausgewertete Logs: <b>1 Datei(en)</b> &nbsp;|&nbsp; Letztes Update: <b>30.12.2026 21:35:01</b></div>
 <h2>🏆 Spieler-Ranking (Klicke auf einen Namen für Detail-Stats)</h2>
 <table><tr><th>#</th><th>Spieler</th><th>Kills</th><th>Tode</th><th>K/D</th><th>💣 Granaten</th><th>Lieblingswaffe</th><th>Zuletzt gesehen</th></tr>
-<tr><td>1</td><td><a href="player_WJD_Supersonnig_205109.html"><b>[WJD]Supersonnig</b></a></td><td>0</td><td>0</td><td>0.0</td><td>0</td><td>-</td><td>30.12.2026 21:28:02</td></tr>
+<tr><td>1</td><td><a href="player_WJD_Supersonnig_205109.html"><b>[WJD]Supersonnig</b></a></td><td>0</td><td>0</td><td>0.0</td><td>0</td><td>-</td><td>30.12.2026 21:31:56</td></tr>
 <tr><td>2</td><td><a href="player_Franky_5a9749.html"><b>Franky</b></a></td><td>0</td><td>0</td><td>0.0</td><td>0</td><td>-</td><td>29.12.2026 14:06:00</td></tr>
 </table>
 <h2>🗺️ Map-Statistik (Aktive Spielzeit mit ≥ 2 Spielern)</h2>
