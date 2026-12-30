@@ -26,14 +26,14 @@ tr:hover { background: #2a312a; }
     
     <script>
     (function() {
-        const generatedAt = 1798644301;
+        const generatedAt = 1798644601;
         const maxAgeSeconds = 420; 
         const now = Math.floor(Date.now() / 1000);
         if ((now - generatedAt) > maxAgeSeconds) {
             const box = document.getElementById("live-status-box");
             if (box) {
                 box.style.borderLeftColor = "#d9534f";
-                box.innerHTML = '🔴 <b>OFFLINE</b> &nbsp;|&nbsp; Server ist derzeit nicht erreichbar (Letztes Signal: 30.12.2026 16:25 Uhr)';
+                box.innerHTML = '🔴 <b>OFFLINE</b> &nbsp;|&nbsp; Server ist derzeit nicht erreichbar (Letztes Signal: 30.12.2026 16:30 Uhr)';
             }
         }
     })();
